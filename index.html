@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+	<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+	<link rel="stylesheet" type="text/css" href="./style/style.css">
+	<title>Password Generator</title>
+</head>
+<body>
+	<div id="container">
+		<img id="lock_solid_full" src="./image/lock-solid-full.svg" alt="">
+		<h1 id="title">Password Generator</h1>
+
+		<div id="password_container">
+			<span id="password"></span>
+			<button id="copy">
+				<i id="icon_copy" class="fa-solid fa-copy"></i>
+			</button>
+		</div>
+		<div id="password_items">
+			<div class="item">
+				<input id="size" type="number" name="size">
+				<label for="size">Character Count</label>
+			</div>
+			<div class="item">
+				<input type="checkbox" name="include_uppercase" id="include_uppercase">
+				<label for="include_uppercase">Uppercase Letter</label>
+			</div>
+			<div class="item">
+				<input type="checkbox" name="include_lowercase" id="include_lowercase">
+				<label for="include_lowercase">Lowercase Letter</label>
+			</div>
+			<div class="item">
+				<input type="checkbox" name="include_number" id="include_number">
+				<label for="include_number">Number</label>
+			</div>
+			<div class="item">
+				<input type="checkbox" name="include_special_character" id="include_special_character">
+				<label for="include_special_character">Special Character</label>
+			</div>
+			<button id="generate">Generate Password</button>
+		</div>
+	</div>
+
+	<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+	<script src="./javascript/script.js" type="text/javascript"></script>
+</body>
+</html>
